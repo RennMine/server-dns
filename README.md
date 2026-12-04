@@ -1,0 +1,2 @@
+# server-dns
+all free
